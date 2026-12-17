@@ -1,6 +1,6 @@
 cask "ladybird-nightly" do
-  version "2026.12.16.1602,9762e560f8"
-  sha256 "972a9cfd8ceeb43d157f21e26128af779e018e7b47f5bb2a19c8692a3390365a"
+  version "2026.12.16.2327,8a26b5fe5a"
+  sha256 "0e2806942cf8b0d669a585605c6cc24be6d40feda0aef2733ee9b03237da8fb7"
 
   url "https://github.com/ylluminate/homebrew-ladybird/releases/download/nightly-#{version.csv.first}-#{version.csv.second}/Ladybird-macos-arm64.zip"
   name "Ladybird Nightly"
